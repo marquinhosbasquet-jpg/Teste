@@ -1,0 +1,8 @@
+{
+  "name": "Ferraço Deslocamento ",
+  "description": "Monitoramento de patinete elétrico via Bluetooth com GPS e histórico de viagens.",
+  "requestFramePermissions": [
+    "geolocation",
+    "bluetooth"
+  ]
+}
